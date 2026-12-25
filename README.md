@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pranav Pramod Titambe</h1>
+<h1 align="center">Hi 👋, I'm Pranav</h1>
 <h3 align="center">I am passionate Full-Stack Web developer having strong fundamental knowledge about web technologies and various frameworks.</h3>
 
 - 🔭 I’m currently working on **NextJs, Spring Boot**
